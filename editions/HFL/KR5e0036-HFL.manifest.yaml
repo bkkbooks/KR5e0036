@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5e0036/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5e0036/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上方鈞天演範真經
+  date: '2015-08-29 02:07:12.968850'
+  source:
+    repository: kanripo
+    path: KR5e0036
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0036_000-HFL.yaml, hash: 'sha256:bca4b473b2b4bc58d7c59c0ba38a896fa58403d9557a2363be6921a9e574e6bf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0036_000-HFL.markers.yaml, hash: 'sha256:3b9a80fe83ec064f6e2ad87304865228de11f94e07c8381aa48f8862468a51ef'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0036_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 297
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:adee6dfdc32c5785e3db398106352ec6eeb894b8a1f7101ccfdd32881c3573e3

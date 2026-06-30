@@ -1,0 +1,26 @@
+canonical_identifier: bkk:krp/KR5e0036/ZTDZ/v1/juan/0
+seq: 0
+front:
+  text: 二經同卷伯四
+  hash: sha256:9ec420bbc2c1db5749cf59383299fb3bee89de1cd0420d9706bf559d07bd3322
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5e0036_SJB_000-240912a, image: sjb/24/240912a.png}
+body:
+  text: 上方鈞天演範真經太来两同書上方鈞天演範真經集德符天履道章上我之上者忠孝而敬之我之下者慈愛而遜之用捨柔和之行藏仁義之先人而諒之外身而照之其于萬彙也方便而善之其於内外也中正而德之還能猶是者適道而順矣體道頤神至德章中有象之相即非真相无神之神乃曰真神神之聖也則在昭清覺靜慧之鄉神之昏也則居恐怒喜思憂之境若能破此有象而成无神之神者則長生久視之道幾哉二相昭清理法章下无神非真而名其鬼真輔无神抱陽曰仙真爲元一之晶善俌於神也神爲无始之宗藉晶而全也淵哉釋有爲之夢歸无相之身即得靈光匪測而曰聖人之躬也紫清真人而作偈云道宗無爲主悟覺由心行廓落清漢光厄障悉抛去真輔元始魂秀凝霞空同神居有間根即得無間功上方鈞天演範真經終
+  hash: sha256:f5b87fafd1660720d0575dd2be4943b729916a9e2dcf6349db560d34213b12d7
+metadata:
+  title: 上方鈞天演範真經
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+  date: '2015-08-29 02:07:12.968850'
+  source:
+    repository: kanripo
+    path: KR5e0036/KR5e0036_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:4491f260d6e47ec3b7708cb5b36af775f31fd7d91fd0cc0c8ea4f419156bdfcd
